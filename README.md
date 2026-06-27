@@ -1,4 +1,3 @@
-# Biuzin-mod-menu
 local player = game.Players.LocalPlayer
 local character = player.Character or player.CharacterAdded:Wait()
 local mouse = player:GetMouse()
@@ -9,7 +8,7 @@ screenGui.Name = "ModMenuGui"
 local frame = Instance.new("Frame", screenGui)
 frame.Size = UDim2.new(0.4, 0, 0.5, 0)
 frame.Position = UDim2.new(0.3, 0, 0.25, 0)
-frame.BackgroundColor3 = Color3.fromRGB(50, 50, 50)
+frame.BackgroundColor3 = Color3.fromRGB(0, 0, 255)
 frame.BorderSizePixel = 2
 frame.BorderColor3 = Color3.fromRGB(0, 0, 255)
 frame.Draggable = true
@@ -29,14 +28,14 @@ closeBtn.Size = UDim2.new(0.1, 0, 1, 0)
 closeBtn.Position = UDim2.new(0.9, 0, 0, 0)
 closeBtn.Text = "X"
 closeBtn.TextColor3 = Color3.new(1, 1, 1)
-closeBtn.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+closeBtn.BackgroundColor3 = Color3.fromRGB(0, 0, 255)
  
 local minimizeBtn = Instance.new("TextButton", titleBar)
 minimizeBtn.Size = UDim2.new(0.1, 0, 1, 0)
 minimizeBtn.Position = UDim2.new(0.8, 0, 0, 0)
 minimizeBtn.Text = "-"
 minimizeBtn.TextColor3 = Color3.new(1, 1, 1)
-minimizeBtn.BackgroundColor3 = Color3.fromRGB(255, 165, 0)
+minimizeBtn.BackgroundColor3 = Color3.fromRGB(0, 0, 255)
  
 closeBtn.MouseButton1Click:Connect(function()
     screenGui:Destroy()
@@ -60,7 +59,7 @@ local function createSwitch(name, position, callback)
     button.Position = UDim2.new(0.05, 0, position, 0)
     button.Text = name .. ": OFF"
     button.TextColor3 = Color3.new(1, 1, 1)
-    button.BackgroundColor3 = Color3.fromRGB(30, 144, 255)
+    button.BackgroundColor3 = Color3.fromRGB(0, 0, 255)
     local enabled = false
  
     button.MouseButton1Click:Connect(function()
